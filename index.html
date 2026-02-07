@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You 💌</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- INTRO -->
+    <section class="intro active">
+      <h1 class="title">
+        I have been expecting you,<br />
+        <span class="highlight">Coconut</span>
+      </h1>
+
+      <p class="subtitle">
+        There’s something I want you to discover.
+      </p>
+
+      <button class="start-btn">Continue</button>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="quiz hidden">
+      <h2 class="question"></h2>
+
+      <!-- TEXT INPUT -->
+      <div class="input-area hidden">
+        <input type="text" placeholder="Type your answer..." />
+        <button class="submit-btn">Submit</button>
+      </div>
+
+      <!-- MCQ ANSWERS -->
+      <div class="answers"></div>
+
+      <!-- FEEDBACK -->
+      <p class="feedback"></p>
+    </section>
+
+    <!-- FINAL -->
+    <section class="final hidden">
+      <p class="final-text">
+        You’ve always found your way to me.<br />
+        Maybe you always will.
+      </p>
+
+      <button class="final-btn" onclick="window.location.href='maze.html'">Find Dumpling 🥟</button>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
